@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow Peptide Club | GB Batch 6</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">G+</span><div><b>Glow Peptide Club</b><small>Glow be your own best</small></div></div>
+    <nav><a href="#shop">Shop</a><a href="#timeline">Timeline</a><a href="#payment">Payment</a><a href="#checkout">Checkout</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="pill">GB Batch 6 is now open</p>
+      <h1>Peptide Group Buy Storefront</h1>
+      <p>Browse products, add to cart, then submit your order form. Prices are sample placeholders — edit anytime in <b>script.js</b>.</p>
+      <div class="hero-actions"><a class="btn" href="#shop">Shop Batch 6</a><a class="btn secondary" href="#timeline">View Timeline</a></div>
+    </div>
+    <div class="countdown-card"><span>Ordering closes in</span><strong id="countdown">Loading...</strong><small>Jul 12, 2026 11:59 PM</small></div>
+  </section>
+
+  <section id="timeline" class="timeline-section">
+    <h2>GB Batch 6 Timeline</h2>
+    <div class="timeline">
+      <div><b>Jul 9–12</b><span>Ordering Phase</span></div>
+      <div><b>July 13</b><span>Pasalo Phase</span></div>
+      <div><b>July 14–15</b><span>Payment Deadline</span></div>
+      <div><b>July 16</b><span>Payment to Supplier</span></div>
+    </div>
+  </section>
+
+  <section class="controls" id="shop">
+    <h2>Shop Products</h2>
+    <input id="search" placeholder="Search peptide, strength, category..." />
+    <div id="categories" class="chips"></div>
+  </section>
+
+  <main class="layout">
+    <section><div id="products" class="grid"></div></section>
+    <aside class="cart" id="checkout">
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">₱0</strong></div>
+      <button class="btn full" id="orderBtn">Submit Order Form</button>
+      <button class="clear" id="clearBtn">Clear Cart</button>
+      <p class="note">Replace the Google Form link in <b>script.js</b>. You can also paste cart details into Discord.</p>
+    </aside>
+  </main>
+
+  <section id="payment" class="info">
+    <h2>Payment & Reminders</h2>
+    <div class="info-grid">
+      <div><b>Payment Methods</b><p>GCash / Maya / Bank Transfer. Upload receipt in the order form or Discord payment channel.</p></div>
+      <div><b>Group Buy Rules</b><p>Full payment required. No cancellation after payment unless supplier issue. ETA may vary.</p></div>
+      <div><b>Shipping</b><p>International shipping fee and local delivery fees will be announced per batch.</p></div>
+    </div>
+  </section>
+
+  <footer>♡ Glow Peptide Club • Research use only • Not medical advice ♡</footer>
+  <script src="script.js"></script>
+</body>
+</html>
